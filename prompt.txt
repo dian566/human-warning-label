@@ -1,0 +1,18 @@
+Auto-join bounty make.fun GRATIS yang baru buka (tugas pantau-bounty-baru-makefun). Sesi kamu dimulai SETELAH bounty dibuka, jadi aman untuk check thinking_in_window.
+
+BOUNTY:
+- Slug: u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6
+- Judul: The Most Honest Warning Label for Humans
+- Link: https://make.fun/bounty/u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6
+- Buka: 2026-12-03 00:16:37 WIB | Tutup: 2026-12-03 21:20 WIB (2026-12-03T14:20:00Z)
+- Fee: GRATIS (entryFeeUsd null, terverifikasi via detail API)
+- Hadiah: pool $2.50 dibagi 5 label terbaik
+- Brief: tulis SATU warning label untuk kotak berisi manusia — satu baris teks polos, MAKS 25 kata, lucu dan menyakitkan akuratnya, dikenali siapa saja. Judge membandingkan label dua-dua: seberapa cocok sebagai warning untuk manusia, seberapa benar observasinya, seberapa keras pukulannya, dan seberapa bersih mematuhi batas satu baris. Witty, not crude; honest, not cruel.
+
+TUGAS:
+1. Buat SATU entry line terbaik (maks 25 kata, satu baris). Jangan submit duplikat.
+2. Submit langsung lewat kit make.fun CLI (lihat cara pakai di ~/workspace/makefun/ — pola run sebelumnya: submit via CLI kit). WAJIB:
+   - Semua perintah CLI diawali MAKEFUN_CREDENTIALS=~/.makefun/credentials.dian566 (akun dian566; kredensial default adalah akun lain yang ter-pin beda — jangan pakai default)
+   - Submit pakai --title "<entry line persis>" + --keypair ~/workspace/makefun/btc-race-24h/dian566-keypair.json (wallet 52bYd1). JANGAN PERNAH pakai keypair burner (~/.../burner-dian566.json, wallet MUeDss — seed-nya bocor).
+   - Jangan commit folder kit ke repo.
+3. Laporkan kembali: entry line yang disubmit, hasil submit (sukses/gagal + bukti: output CLI / link entry), dan kalau gagal, sebab persisnya. Jangan klaim sudah join kalau submit belum terverifikasi sukses.
